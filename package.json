@@ -34,7 +34,7 @@
     "style-loader": "^4.0.0",
     "typescript": "*",
     "webpack": "^5.114.4",
-    "webpack-cli": "^7.3.4",
+    "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
