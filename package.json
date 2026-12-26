@@ -33,7 +33,7 @@
     "prettier": "^3.10.3",
     "style-loader": "^4.0.0",
     "typescript": "*",
-    "webpack": "^5.114.3",
+    "webpack": "^5.114.4",
     "webpack-cli": "^7.3.4",
     "webpack-dev-server": "^6.4.1"
   },
