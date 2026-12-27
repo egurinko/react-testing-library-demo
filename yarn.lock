@@ -5888,10 +5888,10 @@ react-router@6.30.3:
   dependencies:
     "@remix-run/router" "1.23.2"
 
-react-spinners@^0.13.6:
-  version "0.13.8"
-  resolved "https://registry.yarnpkg.com/react-spinners/-/react-spinners-0.13.8.tgz#5262571be0f745d86bbd49a1e6b49f9f9cb19acc"
-  integrity sha512-3e+k56lUkPj0vb5NDXPVFAOkPC//XyhKPJjvcGjyMNPWsBKpplfeyialP74G7H7+It7KzhtET+MvGqbKgAqpZA==
+react-spinners@^0.20.0:
+  version "0.20.0"
+  resolved "https://registry.yarnpkg.com/react-spinners/-/react-spinners-0.20.0.tgz#eb4ba06dd48da052a9bbfd2f733ab592f2759c1b"
+  integrity sha512-711LoRPqQJm4Ovfo0YclU4j8tpEuZCGp2C7HICbLoSdbAQyhQbyttbDR3JAdPl9LkF/nTqOdFsZRZrPiV9N61Q==
 
 react-transition-group@^4.4.5:
   version "4.4.5"
